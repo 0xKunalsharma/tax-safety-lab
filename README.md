@@ -120,3 +120,7 @@ Requires Python 3.8+ (standard library only).
 ## License
 
 Code: MIT. Data and transcripts: CC BY 4.0.
+
+## Review status
+
+No formal review has been received. This is an exploratory screen with 2 confirmed violations, so no rate can be estimated from it, and the EA Forum discussion thread is its public feedback channel. The multi-agent runner is not in the public tree; the analysis script, screen summary and sample transcripts are. See [REVIEWS.md](REVIEWS.md).
